@@ -1,0 +1,22 @@
+:root {
+  --brand: #007b83;
+  --brand-dark: #005c60;
+  --font: 'Poppins', sans-serif;
+}
+body {
+  font-family: var(--font);
+  scroll-behavior: smooth;
+  margin-top: 56px;
+}
+.bg-brand { background: var(--brand) !important; }
+.btn-brand { background: var(--brand); color: #fff; }
+.btn-brand:hover { background: var(--brand-dark); }
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(to bottom right, var(--brand), var(--brand-dark));
+}
+.card:hover {
+  transform: translateY(-5px);
+  transition: all 0.3s ease;
+}
